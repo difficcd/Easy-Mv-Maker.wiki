@@ -87,9 +87,10 @@ badly wrong.
 that strength. **Start / End** are where in the cut it is on, as 0 to 1; an end of 1 keeps it on to
 the end of the cut.
 
-**Colour** adds coloured specks over the whole frame — on the empty canvas too, not only on the
-ink. It is the one thing the per-layer move gave up, kept as an option because it paints
-outside the lines, which the rest of the static deliberately does not.
+**Colour** is the chromatic fringe — the line splits, red to one side and blue to the other,
+like a signal breaking up. It is a red and a blue silhouette of the ink laid behind the line and
+shifted apart, so it works on black ink and on a white background, and it grows with the
+tearing on a bad frame.
 
 It is applied only where the layer has ink. Empty canvas stays empty, so it works on a transparent
 background and in a PNG-sequence export, and the sway, the mask and the part's movement all act
